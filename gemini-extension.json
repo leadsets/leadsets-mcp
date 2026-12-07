@@ -1,0 +1,10 @@
+{
+  "name": "leadsets",
+  "version": "1.0.0",
+  "description": "Unlimited B2B Contact Data for AI Agents, Starting from $29/mo. Search people and companies, enrich records, verify work emails and scrape public company pages over remote MCP.",
+  "mcpServers": {
+    "leadsets": {
+      "httpUrl": "https://mcp.leadsets.ai"
+    }
+  }
+}

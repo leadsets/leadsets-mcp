@@ -1,5 +1,7 @@
 # Leadsets MCP server
 
+**Unlimited B2B Contact Data for AI Agents, Starting from $29/mo.**
+
 [![Leadsets MCP connector](https://glama.ai/mcp/connectors/ai.leadsets.mcp/lead-sets/badges/score.svg)](https://glama.ai/mcp/connectors/ai.leadsets.mcp/lead-sets)
 
 Leadsets is a remote [MCP](https://modelcontextprotocol.io) server that gives AI agents B2B data: people and company search, enrichment, email verification and company website scraping. Add one URL to your client and your agent gets eight tools. Nothing to install or run locally.
@@ -22,7 +24,7 @@ This repository holds connection guides and examples. The server itself is hoste
 
 ## Get an API key
 
-Sign-up is waitlist-only until the public launch on 10 December 2026. [Join the waitlist](https://www.leadsets.ai/signup?utm_source=github&utm_medium=readme&utm_campaign=leadsets-mcp&utm_content=api-key). At launch, the free plan will include 1,000 enrichment records and 100 search records, no card. After you have an account, copy your key from **API keys** in the dashboard. Keys start with `ls_live_`. Keep yours private: don't commit it, paste it into a shared chat or put it in browser code.
+Sign up free at [leadsets.ai/signup](https://www.leadsets.ai/signup?utm_source=github&utm_medium=readme&utm_campaign=leadsets-mcp&utm_content=api-key): 1,000 free enrichments plus 100 free search records, no card. After you have an account, copy your key from **API keys** in the dashboard. Keys start with `ls_live_`. Keep yours private: don't commit it, paste it into a shared chat or put it in browser code.
 
 ## Connect your client
 
@@ -108,7 +110,7 @@ In people search, each person is one record and their company another: pass `inc
 
 ## Limits and pricing
 
-- **Free (at public launch on 10 December 2026):** 1,000 enrichment records and 100 search records (up to 10 per call), one time, no card. Scraping is not on Free. Until then, [join the waitlist](https://www.leadsets.ai/signup?utm_source=github&utm_medium=readme&utm_campaign=leadsets-mcp&utm_content=pricing).
+- **Free:** 1,000 free enrichments plus 100 free search records (up to 10 per call), one time, no card. Scraping is not on Free. [Sign up free](https://www.leadsets.ai/signup?utm_source=github&utm_medium=readme&utm_campaign=leadsets-mcp&utm_content=pricing).
 - **Paid plans:** flat monthly prices with no credits, from $29 a month, with fair-use limits per rolling five hours and per week.
 - **Scraping:** an add-on, sold in scrape units.
 
