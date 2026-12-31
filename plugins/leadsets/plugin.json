@@ -1,0 +1,36 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "leadsets",
+  "version": "1.0.0",
+  "description": "B2B people and company data for agents: search people and companies, enrich a person or company, verify work emails, and read a company's website and open roles, through Leadsets' hosted MCP server. Sign in with your Leadsets account.",
+  "author": {
+    "name": "Leadsets",
+    "url": "https://www.leadsets.ai"
+  },
+  "homepage": "https://www.leadsets.ai/docs/mcp",
+  "repository": "https://github.com/leadsets/leadsets-mcp",
+  "license": "MIT",
+  "keywords": [
+    "b2b data",
+    "lead generation",
+    "prospecting",
+    "email finder",
+    "email verification",
+    "company enrichment",
+    "people search",
+    "sales",
+    "outbound",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "defaultPrompt": [
+          "Find 20 VPs of Sales at US SaaS companies with 50 to 200 employees, with verified work emails.",
+          "Enrich stripe.com and tell me who leads its sales team.",
+          "Verify these emails before I send: ..."
+        ]
+      }
+    }
+  }
+}

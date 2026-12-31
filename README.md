@@ -82,6 +82,19 @@ Custom MCP servers are available on ChatGPT Pro (read-only) and on Business, Ent
 5. Confirm the warning, then **Create** it as a plugin.
 6. Install it, then in a new chat type `@` and pick Leadsets.
 
+### Hermes and OpenClaw
+
+A ready-made plugin package for both is in [`plugins/leadsets`](plugins/leadsets). You can also add the server directly and sign in with OAuth:
+
+```bash
+# Hermes
+hermes mcp add leadsets --url https://mcp.leadsets.ai --auth oauth
+
+# OpenClaw
+openclaw mcp add leadsets --url https://mcp.leadsets.ai --transport streamable-http --auth oauth
+openclaw mcp login leadsets
+```
+
 ### Other clients
 
 Any client that supports remote MCP servers over streamable HTTP works:
@@ -111,7 +124,7 @@ In people search, each person is one record and their company another: pass `inc
 ## Limits and pricing
 
 - **Free:** 1,000 free enrichments plus 100 free search records (up to 10 per call), one time, no card. Scraping is not on Free. [Sign up free](https://www.leadsets.ai/signup?utm_source=github&utm_medium=readme&utm_campaign=leadsets-mcp&utm_content=pricing).
-- **Paid plans:** flat monthly prices with no credits, from $29 a month, with fair-use limits per rolling five hours and per week.
+- **Paid plans:** flat monthly prices with no credits, from $29 a month, with fair-use limits per rolling 8 hours and per week.
 - **Scraping:** an add-on, sold in scrape units.
 
 Every response says what the call used and what's left. Full numbers are on the [pricing page](https://www.leadsets.ai/pricing?utm_source=github&utm_medium=readme&utm_campaign=leadsets-mcp&utm_content=pricing) and in [limits and costs](https://www.leadsets.ai/docs/limits?utm_source=github&utm_medium=readme&utm_campaign=leadsets-mcp&utm_content=limits).
